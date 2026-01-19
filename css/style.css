@@ -1,0 +1,1158 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 7500px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+
+.creative-background{
+    background-image: url(../Images/baclground2.webp);
+    width: 100%;
+    height: 100vh;
+    background-size: cover;
+    position: fixed;
+    position: relative;
+}
+
+.creative-overlay{
+background-color: rgb(0, 0, 0, 0.65);
+    position: absolute;
+    width: 100%;
+    height: 100vh;
+}
+
+
+
+.header{
+    width: 100%;
+    height: 55px;
+    background-color: rgb(214, 198, 231);
+    opacity: 0.7;
+    position: fixed;
+    z-index: 1000;
+}
+
+.home-icon {
+    display: block;
+    float: left;
+    margin-left: 22px;
+    margin-top: 18px;
+    font-size: 20px;
+    color: #3a0d7b;
+}
+
+.header-text{
+    display: inline;
+    background-color: #fff;
+    width: 250px;
+    height: 30px;
+    border-radius: 15px;
+    margin-left: 20px;
+    margin-top: 13px;
+    padding-left:40px ;    
+}
+
+.header-text:focus{
+    border: 3px solid rgb(160, 9, 210);
+}
+
+.header-search{
+    display:inline-block;
+    margin-left: -240px;
+    text-align: center;
+}
+
+.header-list{
+    float: right;
+}
+
+.header-list li{
+    list-style: none;
+    display: inline-block;
+    padding-top: 15px;
+    margin-right: 35px;
+    font-size: 17px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.header-list li a{
+    position: relative;
+ text-decoration: none;
+    /* color: #2d1255; */
+color: #542696;
+}
+
+.header-list{
+    margin-top: -42px;
+}
+
+.header-list li a::after{
+    position: absolute;
+    content: " ";
+
+    width:0 ;
+    height: 2px;
+
+    left: 0;
+    bottom:-2px;
+
+    background-color: rgb(98, 0, 195);
+    border-radius: 4px;
+}
+
+.header-list li a:hover::after{
+    width: 100%;
+    transition: 0.7s;
+}
+
+.ul-blog{
+    position: absolute;
+    width: 150px;
+    height: 140px;
+
+    background-color: #fff;
+    color: #000;
+
+    list-style: none;
+    text-align: center;
+
+    border-radius: 9px;
+    border: 3px solid rgb(159, 134, 177);
+
+    margin-top: 5px;
+
+    visibility: hidden;
+    top: 100%;
+    
+}
+
+.li-blog{
+    font-size: 15px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding: 2px;
+}
+
+.li-blog::after{
+    position: absolute;
+
+    width: 0;
+    height: 7px;
+
+    bottom:-3px;
+    left:0 ;
+
+    background-color: rgb(60, 255, 0);
+}
+
+.li-blog a :hover::after{
+  width: 100%;
+  transition: 0.5;
+}
+
+.a-blog{
+    position: relative;
+}
+
+.a-blog:hover .ul-blog{
+ visibility: visible;
+ transition: 1s;
+}
+
+/* //////////////////////////////////////////////////////////// */
+
+.creative-content{
+    position: absolute;
+    
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%,-50%);
+    text-align: center;
+    width: 950px;
+}
+
+.creative-title{
+    font-size: 50px;
+    text-transform: capitalize;
+    color: #fff;
+}
+
+.creative-p{
+    letter-spacing: 3px;
+    word-spacing: 3px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: #cbc1c1;
+    margin: 17px 13px;
+}
+
+.creative-button{
+    width: 130px;
+    height: 55px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    border-radius: 17px;
+    font-size: 20px;
+    margin: 0 6px;
+}
+
+.creative-button1{
+background-color: #fff;
+color: #000;
+}
+
+.creative-button2{
+color: #000;
+background-color: #a095c2;
+}
+
+.creative-button1:hover{
+    background-color: rgb(255, 255, 255,0.5);
+}
+
+.creative-button2:hover{
+    background-color:rgb(106, 85, 128) ;
+}
+
+/* /////////////////////////////////////////////////////////////// */
+.welcome-div{
+    height: 100vh;
+    width: 100%;
+}
+
+.welcome-title{
+    margin-top: 130px;
+    text-align: center;
+    font-size: 48px;
+}
+
+.welcome-line{
+    width: 130px;
+    height: 4px;
+    background-color: #715b90;
+    margin: auto;
+    margin-top: 10px;
+    border-radius: 20px;
+}
+
+.welcome-container{
+    width: 80%;
+    margin: auto;
+    margin-right: 0px;
+}
+
+.welcome-parent{
+margin-left: -120px;
+}
+
+.welcome-item{
+    width: 23%;
+    text-align: center;
+    background-color: rgb(230, 219, 243);
+    float: left;
+    margin-top: 120px;
+    padding: 18px 15px;
+    border-radius: 10px;
+    position: relative;
+    border: 1px solid #ddd7d7;    
+}
+
+.item2{
+    margin: 0px 8%;
+    margin-top: 120px;
+}
+
+.welcome-icon{
+    margin: 20px 0;
+    font-size: 33px;
+    color: #3a0d7b;
+}
+
+.welcome-contenth2{
+    margin: 28px 0;
+    font-size: 23px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif ;
+    text-transform: capitalize;
+}
+
+.welcome-p{
+    margin: 28px 0;
+    font-size: 17px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.welcome-readmore{
+    color: #541ab3;
+    font-size: 19px;
+    text-transform: capitalize;
+    text-decoration: none;
+}
+
+.welcome-item::after{
+    position: absolute;
+    content: '';
+    
+    width:0 ;
+    height:0 ;
+
+    top:0 ;
+    left: 0;
+
+    background-color: #694d8f;
+    opacity: 0;
+    border-radius: 10px;
+}
+
+.welcome-item:hover::after {
+ width: 100%;
+ height: 100%;
+ opacity: 0.3;
+ transition: 0.3s; 
+}
+
+.welcome-item:hover .welcome-contenth2{
+    color: #545356;
+}
+
+.welcome-item:hover .welcome-p{
+    color: #1b0040;
+}
+
+.welcome-item:hover .welcome-readmore{
+    color: #8b5cce;
+}
+
+.welcome-item:hover .welcome-icon{
+    color: rgb(127, 35, 184);
+}
+
+/* ///////////////////////////////////////////////////////////////// */
+
+.featured-background{
+    background-color: #ebe4f5;
+    width: 100%;
+    height: 100vh;
+}
+
+.featured-title{
+    padding-top: 90px;
+    text-align: center;
+    font-size: 45px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.featured-line{
+    width: 115px;
+    height: 4px;
+    background-color: #715b90;
+    margin: auto;
+    margin-top: 10px;
+    border-radius: 22px;
+}
+.featured-parent{
+    margin-left: 150px;
+}
+
+.featured-item{
+    width: 23%;
+    height: 200PX;
+    float: left;
+    margin-top: 65px;
+    border-radius: 10px;
+    margin-left: 60px;
+    position: relative;
+}
+
+.featured-item2{
+    margin:65px 0 0 60px ;
+}
+ 
+.featured-item img{
+    width: 100%;
+    height: 100%;
+    border-radius: inherit;
+}
+
+.featured-content{
+    text-align: center;
+
+    background-color: rgb(0, 0, 0, 0.4);
+    border-radius: inherit;
+   
+    width: 100%;
+    height: 100%;
+
+    opacity: 0.5;
+    top: 0;
+    left: 0;
+    transition: 0.3s;
+
+    position: absolute;
+    visibility: hidden;
+}
+
+.featured-contenth2{
+    font-size: 34px;
+    padding-top:30px;
+    text-transform: uppercase;
+}
+
+.featured-contentp{
+    color: #e7e5ec ;
+    font-size: 20px;
+    padding: 18px 0;
+}
+
+.featured-content a{
+    background-color: #e6deee;
+    display: inline-block;
+    width: 42px;
+    height: 30px;
+    padding: 8px;
+    margin: 0 2px;
+    border-radius: 10px;
+}
+
+.featured-content a:hover{
+    background-color: #ccb0f7;
+}
+
+.featured-item:hover  .featured-content{
+    visibility: visible;
+    opacity: 0.8;
+}
+
+/* /////////////////////////////////////////////////////////////////// */
+
+.offer-div{
+    width: 100%;
+    height: 100vh;
+    background-color: #fff;
+    margin-top: 39.7%;
+    overflow: auto;
+}
+
+.offer-title{
+    text-align: center;
+    margin: auto;
+    font-size: 42px;
+    margin-top: 55px;
+}
+
+.offer-line{
+    background-color: #715b90;
+    width: 60px;
+    height: 3px;
+    margin: auto;
+}
+
+.offer-container{
+    width: 80%;
+    margin: auto;
+    margin-top: 50px;
+    margin-left:15%;
+}
+
+.offer-item{
+    width: 26%;
+    height: 220px;
+    background-color: rgb(230, 219, 243);
+    border: 1px solid #ece2f5;
+    float: left;
+    margin-top:40px ;
+    padding:15px;
+    border-radius: 10px;
+    position: relative;
+}
+
+.offer-item2{
+    margin: 0 5%;
+    margin-top:40px ;    
+}
+
+.offer-icon {
+    font-size: 27px;
+    position: absolute;
+    color: #3a0d7b;
+ }
+ .offer-icon a{
+    color: #3a0d7b;
+ }
+.offer-content{
+    margin-left: 38px;
+}
+.offer-span{
+    font-weight: bold;
+    font-size: 25px;
+}
+.offer-p{
+    font-size: 17px;
+    font-family: "Merriweather", serif;
+   margin-top: 15px;
+}
+.offer-item::after{
+position: absolute;
+content: "";
+
+width: 0;
+height: 0;
+
+top: 0;
+left: 0;
+
+background-color: #694d8f;
+border-radius: inherit;
+opacity: 0;
+}
+
+.offer-item:hover::after{
+    width: 100%;
+    height: 100%;
+    opacity: 0.3;
+transition: 0.3s;
+}
+
+.offer-item:hover .offer-icon a{
+    color: rgb(127, 35, 184);
+}
+
+.offer-item:hover .offer-span{
+    color: #545356;
+}
+
+.offer-item:hover .offer-p{
+    color: #1b0040;
+}
+/* //////////////////////////////////////////////////////////////////////// */
+
+
+.why-container{
+    height: 100vh;
+    background-color: #ebe4f5;
+    padding-left: 80px;
+}
+
+.why-sentence h2{
+    font-size: 40px;
+    padding-top: 150px;
+    text-transform: capitalize;
+  font-family: "BBH Hegarty", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.why-line{
+    width: 85px;
+    height: 3px;
+    background-color: #694d8f;
+    border-radius: 5px;
+    padding-left: 3px;
+    margin-top: 5px;
+}
+
+.why-description{
+    margin: 45px 0;
+    color: rgb(132, 128, 128);
+     width: 480px;
+}
+
+.why-subcontent{
+    margin: 35px 0;
+}
+
+.why-subcontent i{
+    display: inline;
+    color: #6641a0;
+    font-size: 20px;
+}
+
+.why-subcontent span{
+    color: #1c1120;
+    font-size: 18px;
+}
+
+.why-img{
+    background-image: url(../Images/purple-bottle-perfume-with-purple-flowers-background_1148406-18964.jpg);
+    background-size: cover;
+    margin-left: 960px;
+    width: 310px;
+    height: 370px;
+    margin-top: -370px;
+    border-radius: 7px;
+}
+
+.why-circles{
+    margin-left: 1080px;
+   letter-spacing: 15px;
+}
+
+.why-circle{
+   display: inline-block;
+   background-color: #8f8c8c;
+   margin-bottom: -22px;
+   width: 17px;
+   height: 17px;
+   border-radius: 50%;
+}
+
+.why-circle1{
+    background-color: #8468ab;
+}
+
+.why-circle2:hover{
+    background-color: #8468ab;
+}
+
+/* //////////////////////////////////////////////////////////////////////////////// */
+
+.clients-container{
+    background-image: url(../Images/happy-image.jpg);
+    background-attachment: fixed;
+    background-size: cover;
+    width: 100%;
+    height: 50%;
+    margin: 5% 0 0 0 ;
+}
+
+.clients-content{
+    margin-top: 10%;
+  font-family: "BBH Hegarty", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+ margin-left: 13%;
+ float: left;
+ text-align: center;
+}
+
+.clients-subcontent{
+    margin-top: 15px;
+}
+
+.clients-content i{
+    color: #5d3c92;
+    font-size: 35px;
+    display: inline-block;
+}
+
+.clients-content p{
+    font-size: 18px;
+    color: rgb(243, 223, 255);
+}
+
+.clients-content span{
+    font-size: 18px;
+    color: rgb(243, 223, 255);
+}
+
+/* ////////////////////////////////////////////////////////////////////////////// */
+
+.pricing-title{
+    text-align: center;
+    margin: auto;
+    font-size: 42px;
+    margin-top: 55px;
+}
+
+.pricing-line{
+    background-color: #715b90;
+    width: 100px;
+    height: 4px;
+    margin: auto;
+    margin-top: 10px;
+    border-radius: 4px;
+}
+.pricing-container{
+    width: 80%;
+    margin: auto;
+}
+
+.pricing-div{
+    border: 1px solid rgb(188, 155, 209);
+    width: 23%;
+    height: 400px;
+    float: left;
+    text-align: center;
+    margin-top: 120px;
+    border-radius: 16px;
+    padding-top: 30px;
+    position: relative;
+}
+
+.pricing-div::after{
+    position: absolute;
+    content: '';
+
+    width: 100%;
+    height: 0;
+
+    top: 0;
+    right: 0;
+
+    background-color: #694d8f;
+    opacity: 0.1;
+    transition: 0.4s;
+    border-radius: 16px;
+}
+
+.pricing-div:hover::after{
+    width: 100%;
+    height: 100%;
+    opacity: 0.3;
+}
+
+.pricing-div1{
+    margin-left: 80px;
+}
+
+.pricing-div2{
+    margin:120px 90px 0 90px ;
+}
+
+.pricing-divtitle{
+    font-size: 25px;
+    color: #250545;
+}
+
+.pricing-div:hover .pricing-divtitle{
+    color: #451494;
+}
+
+.pricing-div> p{
+    margin: 21px 0;
+    font-size: 18px;
+    color: #423845;
+}
+
+.pricing-circle{
+    height: 110px;
+    width: 110px;
+    border-radius: 50%;
+    border: 3px solid rgb(188, 155, 209);
+    margin: auto;
+    text-align: center;
+    margin-top: 15px;
+}
+.pricing-div:hover .pricing-circle{
+    border: 3px solid rgb(95, 52, 122);
+}
+
+.pricing-circleprice{
+    margin-top: 25px;
+    font-size: 32px;
+    color: #60516a;
+}
+
+.pricing-circleprice2{
+    color: #60516a;
+}
+
+.pricing-button{
+    margin-top: 15px;
+    width: 170px;
+    height: 30px;
+    border-radius: 9px;
+    background-color: rgb(225, 214, 237);
+    font-size: 15px;
+    border: 2px solid rgb(150, 136, 165);
+}
+
+.pricing-div:hover .pricing-button{
+    color: #3a0d7b;
+    background-color: #e9dbf6;
+}
+
+/* /////////////////////////////////////////////////////////////////////////////////////////// */
+
+
+.noura-container{
+    background-image: url(../Images/nora\ background333.webp);
+    background-attachment: fixed;
+    background-size: cover;
+    width: 100%;
+    height:420px;
+    margin-top: 720px ;
+}
+.noura-div1{
+    float: left;
+}
+.noura-div2{
+    float: left;
+}
+.noura-img1 {
+    background-image: url(../Images/marketing-gurl333.avif);
+    background-size: cover;
+    background-position: center;
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    float: left;
+    margin:65px 0 0 190px;
+}
+.noura-img2 {
+background-image: url(../Images/marketing\ gurllll.jpg);
+    background-size: cover;
+    background-position: center;
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    float: left;
+    margin:65px 0 0 190px;
+}
+.noura-content{
+    float: left;
+    margin: 110px 0 0 20px;
+    font-size: 20px;
+}
+
+.noura-content p{
+    margin-top: 13px;
+    color: #450d92;
+}
+.noura-span{
+ padding-top: 255px;
+ margin-left: 210px;
+color: #312d35;
+width: 420px;
+font-size: 17px;
+}
+
+/* ////////////////////////////////////////////////////////////////////////////////// */
+
+.team-div{
+    width: 100%;
+    height: 100vh;
+}
+.team-title{
+    margin-top: 130px;
+    text-align: center;
+    font-size: 50px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.teamtitle-line{
+    width: 90px;
+    height: 4px;
+    background-color: #715b90;
+    margin: auto;
+    margin-top: 10px;
+    border-radius: 20px;
+}
+
+.team-container{
+    width: 80%;
+    margin: auto;
+}
+
+.team-item{
+     float: left;
+
+    width: 30%;
+    height: 310px;
+
+    text-align: center;
+    margin-top: 120px;
+    padding-top: 10px;
+
+    border-radius: 10px ;
+    background-color: rgb(230, 219, 243);
+    position: relative;
+}
+.item-2{
+ margin: 120px 5% 0 5%;
+}
+.team-img{
+    width: 250px;
+    height: 200px;
+    margin: auto;
+    margin-top: 15px;
+     background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.team-img1{
+background-image: url(../Images/ux-designer333.avif);
+}
+
+.team-img2{
+background-image: url(../Images/background-9999.avif);
+}
+
+.team-img3{
+    background-image: url(../Images/stylish-female-office-employee-with-auburn-hair-wearing-lavender-wrap-dress-poses-confidently_928211-24092.jpg);
+}
+.team-overlay{
+    position: absolute;
+
+    width:100% ;
+    height: 100%;
+
+    top: 0;
+    left: 0;
+
+    background-color: #242125;
+    opacity: 0.4;
+    visibility: hidden;
+}
+
+.team-overlay a{
+    display: block;
+    margin-left: auto;
+    background-color: rgb(134, 5, 239);
+     color: white;
+    width: 40px;
+    height: 40px;
+    z-index: 90000;
+   position: relative;
+}
+
+.team-overlay a i{
+    line-height: 40px;
+}
+
+.team-item:hover .team-overlay{
+    visibility: visible;
+}
+
+.team-p{
+    padding: 10px 0;
+    font-size: 16px;
+    color: #3e3939;
+}
+
+.team-item::after{
+    position: absolute;
+    content: '';
+
+    top: 0;
+    right: 0;
+
+    width:100% ;
+    height: 0;
+
+    background-color: #694d8f;
+    opacity: 0.3;
+    transition: 0.5s;
+    border-radius: 10px;
+}
+
+.team-item:hover::after{
+    width: 100%;
+    height: 100%;
+}
+
+.team-p{
+    font-size: 24px;
+    color: #512b6b;
+}
+
+.team-span{
+    font-size: 15px;
+    color: #42364a;
+}
+
+.team-item:hover .team-p{
+color: #fff;
+}
+.team-item:hover .team-span{
+    color: #450d92;
+}
+/* ////////////////////////////////////////////////////////////////////////////////////////////// */
+
+.recent-div{
+    width: 100%;
+    height: 100vh;
+    background-color: #ebe4f5;
+}
+.recent-title{
+    margin-top: 150px;
+    padding-top: 30px;
+    text-align: center;
+    font-size: 50px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.recenttitle-line{
+    width: 90px;
+    height: 4px;
+    background-color: #715b90;
+    margin: auto;
+    margin-top: 10px;
+    border-radius: 20px;
+}
+
+.recent-container{
+    width: 80%;
+    margin: auto;
+    margin-left: 170px;
+}
+
+.recent-item{
+    width: 25%;
+    height: 460px;
+    border: 1px solid rgb(100, 0, 128);
+    border-radius: 12px;
+    text-align: center;
+    float: left;
+    padding-top: 20px;
+    margin-top: 90px;
+    position: relative;
+    margin-left: 6%;
+}
+.recent-item::after{
+    position: absolute;
+    content: '';
+
+    width: 100%;
+    height: 0%;
+
+    top: 0;
+    left: 0;
+
+    background-color: #695d8f;
+    opacity: 0.6;
+    transition: 0.4s;
+    border-radius: 12px;
+}
+
+.recent-item:hover::after{
+    height: 100%;
+}
+
+.recent-item2{
+    margin: 90 10%;
+}
+.recent-img{
+    background-size: cover;
+    background-position: center;
+    width: 200px;
+    height: 150px;
+    margin: auto;
+    z-index: 20;
+    position: relative;
+}
+.recent-img1{
+    background-image: url(../Images/mareting-girl777.jpg);
+}
+
+.recent-img2{
+    background-image: url(../Images/marketing-girl888.avif);
+}
+.recent-img3{
+    background-image: url(../Images/sales-img111.jpg);
+}
+.recent-icons{
+    padding: 22px 20px;
+    z-index: 10000;
+    position: relative;
+}
+.recent-icons a{
+    color: #7a2cf8;
+}
+.recent-icons span{
+    color: #372b43;
+    font-size: 17px
+}
+.recent-facebook{
+    float: left;
+}
+.recent-linkdin{
+    float: left;
+    margin: 0 30px;
+}
+.recent-twitter{
+    float: left;
+}
+.recent-p{
+    margin: 13px 0;
+    font-size: 19px;
+}
+.recent-info{
+   margin-top: 35px;
+   font-size: 16px;
+   color: #42364a;
+}
+
+.recent-readmore{
+    display: block;
+    text-decoration: none;
+    margin-top: 45px;
+    font-size: 19px;
+    color: #541ab3;
+    z-index: 500;
+    position: relative;
+}
+
+.recent-item:hover .recent-p{
+    color: #f6f2fa;
+    z-index: 100;
+    position: relative;
+}
+
+.recent-item:hover .recent-info{
+    color: #2b095b;
+    z-index: 200;
+    position: relative;
+}
+
+.recent-item:hover .recent-readmore{
+    color: #8b5cce;
+   z-index: 300;
+    position: relative;
+}
+/* ///////////////////////////////////////////////////////////////////////////////////////////////// */
+
+.div-reserved{
+    height: 47%;
+    background-color:#dfccf8 ;
+    margin: auto;
+    text-align: center;
+}
+
+.reserved-img{
+    padding-top: 15px;
+}
+.reserved-img img{
+    border: 1px solid rgb(199, 184, 201);
+    border-radius: 20px;
+}
+.reserved-icons{
+    margin-top: 11px;
+    margin-left: 38.5%;
+}
+
+.reserved-icon{
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    float: left;
+    background-color: #9b6ddd;
+    color: #fcfcfc;
+    margin-left: 8px;
+}
+.reserved-icons i{
+    line-height: 48px;
+    font-size: 28px;
+}
+.copyright{
+    margin-top: 100px;
+    font-size: 16px;
+    color: #3e3d3e;
+}
+.reserved-icon:hover{
+    /* background-color: #8e3fdd7; */
+    background-color: #8518de;
+transition: 0.2s;
+}
+
+
+
+
+
+
+
+
+
